@@ -37,4 +37,4 @@ Sheep drop sheepskin if using [Sheepskin](https://steamcommunity.com/sharedfiles
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/LegacyArk?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2070686241) | tags: biodiversity, animal vault, genetic engineering
+[![Image](https://img.shields.io/github/v/release/emipa606/LegacyArk?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2070686241) | biodiversity, animal vault, genetic engineering
